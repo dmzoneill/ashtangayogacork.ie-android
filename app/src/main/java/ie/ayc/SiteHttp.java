@@ -114,7 +114,7 @@ public final class SiteHttp {
       final HttpURLConnection connection, final String codeTagXXXXXXXXXXXX)
       throws IOException { // x
     final int responseCode = connection.getResponseCode();
-    Log.v(codeTag, " response code: " + responseCode);
+    Log.v(codeTagXXXXXXXXXXXX, " response code: " + responseCode);
     final InputStream inputStream =
         responseCode >= HTTP_SUCCESS_MIN && responseCode <= HTTP_SUCCESS_MAX
             ? connection.getInputStream()

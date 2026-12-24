@@ -91,7 +91,7 @@ public final class Login extends AppCompatActivity implements AsyncResponse {
     } catch (NullPointerException e) {
     }
 
-    LinearLayout loginForm = findViewById(R.id.loginForm);
+    LinearLayout loginForm = findViewById(R.id.login_form);
     loginForm.setVisibility(View.GONE);
 
     final EditText editname = this.findViewById(R.id.edittext_username);
@@ -238,7 +238,7 @@ public final class Login extends AppCompatActivity implements AsyncResponse {
     Log.v("ayc-delegate-stage", String.valueOf(stage));
 
     ImageView loading = findViewById(R.id.loadingView);
-    LinearLayout loginForm = findViewById(R.id.loginForm);
+    LinearLayout loginForm = findViewById(R.id.login_form);
 
     try {
       JSONObject reader = new JSONObject(output);

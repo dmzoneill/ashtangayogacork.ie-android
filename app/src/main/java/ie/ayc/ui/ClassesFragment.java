@@ -1,5 +1,6 @@
 package ie.ayc.ui;
 
+import android.content.Context;
 import android.content.DialogInterface;
 import android.graphics.Color;
 import android.graphics.Typeface;
@@ -260,7 +261,7 @@ public final class ClassesFragment extends Fragment implements Observer {
       String lastdate = "";
       Log.v("ayc-classes-table", " length: " + classes.length());
 
-      LayoutInflater vi = FormColumns.inflater(getActivity());
+      LayoutInflater vi = ie.ayc.FormColumns.inflater(getActivity());
 
       for (int t = 0; t < classes.length(); t++) {
         Log.v("ayc-classes", " row: " + t);
@@ -456,7 +457,7 @@ public final class ClassesFragment extends Fragment implements Observer {
       while (it.hasNext()) {
         String str = it.next();
         try {
-          LayoutInflater wvi = FormColumns.inflater(getActivity());
+          LayoutInflater wvi = ie.ayc.FormColumns.inflater(getActivity());
           int res87 = R.layout.credits_table_row;
           LinearLayout creditTypeRow = (LinearLayout) wvi.inflate(res87, null);
           TextView creditAmount = (TextView) creditTypeRow.getChildAt(0);
@@ -496,7 +497,7 @@ public final class ClassesFragment extends Fragment implements Observer {
     for (int t = 0; t < bookings.length(); t++) {
       try {
         JSONObject booking = bookings.getJSONObject(t);
-        LayoutInflater wvi = FormColumns.inflater(getActivity());
+        LayoutInflater wvi = ie.ayc.FormColumns.inflater(getActivity());
         int res88 = R.layout.booking_table_row;
         LinearLayout bookingRow = (LinearLayout) wvi.inflate(res88, null);
         ie.ayc.BookingRows.populate(
@@ -509,7 +510,7 @@ public final class ClassesFragment extends Fragment implements Observer {
     }
 
     if (bookings.length() == 0) {
-      LayoutInflater wvi = FormColumns.inflater(getActivity());
+      LayoutInflater wvi = ie.ayc.FormColumns.inflater(getActivity());
       int res89 = R.layout.empty_msg_table_row;
       TableRow bookingRow = (TableRow) wvi.inflate(res89, null);
       TextView empty = (TextView) bookingRow.getChildAt(0);

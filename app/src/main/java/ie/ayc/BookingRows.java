@@ -4,6 +4,7 @@ import android.content.Intent;
 import android.net.Uri;
 import android.util.Log;
 import android.view.View;
+import android.view.ViewGroup;
 import android.view.animation.Animation;
 import android.widget.ImageButton;
 import android.widget.TextView;
@@ -60,7 +61,7 @@ public final class BookingRows {
    */
   public static void populate(
       final Fragment host,
-      final View bookingRow,
+      final ViewGroup bookingRow,
       final JSONObject booking,
       final Animation scale,
       final String logTag)

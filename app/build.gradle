@@ -1,12 +1,16 @@
 apply plugin: 'com.android.application'
-apply plugin: 'com.google.gms.google-services'
+// google-services.json was removed from the repo in #10, and the Google Services plugin fails without it.
+// Apply the plugin only when a local copy of the file is present.
+if (file('google-services.json').exists()) {
+    apply plugin: 'com.google.gms.google-services'
+}
 
 android {
-    compileSdkVersion 33
+    compileSdkVersion 37
 
     defaultConfig {
         applicationId "ie.ayc"
-        minSdkVersion 19
+        minSdkVersion 24
         targetSdkVersion 33
         versionCode 53
         versionName "1.0"
@@ -22,6 +26,10 @@ android {
         }
     }
     namespace 'ie.ayc'
+
+    buildFeatures {
+        buildConfig = true
+    }
 }
 
 allprojects {
